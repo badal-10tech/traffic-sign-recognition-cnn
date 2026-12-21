@@ -1,0 +1,25 @@
+# Dataset (download separately)
+data/
+*.zip
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Reports
+REPORT_*.md
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+# Logs
+*.log
+# Environment variables
+.env.DS_Store

@@ -1,0 +1,12 @@
+# Python 3.11 was used for this project
+tensorflow==2.20.0
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn>=1.0      # StratifiedGroupKFold is used for the track-aware split
+pillow
+jupyter
+ipykernel
+streamlit              # demo app (app.py)
+

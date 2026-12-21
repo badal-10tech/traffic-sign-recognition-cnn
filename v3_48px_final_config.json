@@ -1,0 +1,16 @@
+{
+  "img_size": 48,
+  "use_equalize": true,
+  "models": [
+    "v3_48px_member1_seed42.keras",
+    "v3_48px_member2_seed7.keras",
+    "v3_48px_member3_seed2024.keras"
+  ],
+  "final_predictor": "Ensemble",
+  "use_tta": false,
+  "seeds": [
+    42,
+    7,
+    2024
+  ]
+}
